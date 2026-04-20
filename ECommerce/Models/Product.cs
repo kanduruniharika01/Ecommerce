@@ -20,6 +20,16 @@ namespace ECommerce.Models
 
         [Required]
         public string ImageUrl { get; set; }
+        [Required]
+        public string ImageUrl1 { get; set; }
+        public string ImageUrl2 { get; set; }
+        public string ImageUrl3 { get; set; }
+        public string ImageUrl4 { get; set; }
+        public string ImageUrl5 { get; set; }
+        public string ImageUrl6 { get; set; }
+        public string ImageUrl7 { get; set; }
+
+
 
         public bool isActive { get; set; } = true;
 
@@ -31,6 +41,13 @@ namespace ECommerce.Models
         public ICollection<OrderItem> OrderItems { get; set; }
         public ICollection<CartItem> CartItems { get; set; }
         public ICollection<WishlistItem> WishlistItems { get; set; }
+
+        //public ICollection<ProductImage> Images { get; set; }
+        //public ICollection<ProductFeature> Features { get; set; }
+
+
+        //public ICollection<ProductImage> Images { get; set; } = new List<ProductImage>();
+        //public ICollection<ProductFeature> Features { get; set; } = new List<ProductFeature>();
 
     }
 }

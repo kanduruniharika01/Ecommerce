@@ -19,6 +19,8 @@ namespace Ecommerce.Data
         public DbSet<Manager> Managers { get; set; }
         public DbSet<Wishlist> Wishlists { get; set; }
         public DbSet<WishlistItem> WishlistItems { get; set; }
+        public DbSet<ProductImage> ProductImages { get; set; }
+        public DbSet<ProductFeature> ProductFeatures { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -140,6 +142,16 @@ namespace Ecommerce.Data
             modelBuilder.Entity<OrderItem>()
                 .Property(oi => oi.UnitPrice)
                 .HasColumnType("decimal(18,2)");
+
+            //modelBuilder.Entity<Product>()
+            //    .HasMany(p => p.Images)
+            //    .WithOne(i => i.Product)
+            //    .HasForeignKey(i => i.ProductId);
+
+            //modelBuilder.Entity<Product>()
+            //    .HasMany(p => p.Features)
+            //    .WithOne(f => f.Product)
+            //    .HasForeignKey(f => f.ProductId);
         }
     }
 }

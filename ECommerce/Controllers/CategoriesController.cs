@@ -120,7 +120,7 @@ namespace ECommerce.Controllers
                 {
                     ProductId = p.ProductId,
                     ProductName = p.ProductName,
-                    ProductDescription = p.ProductDescription,
+                    //ProductDescription = p.ProductDescription,
                     Price = p.Price,
                     Stockquantity = p.Stockquantity,
                     ImageUrl = p.ImageUrl,
